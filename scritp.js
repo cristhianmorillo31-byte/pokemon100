@@ -15,11 +15,11 @@ let huracan = document.getElementById("fan")
 
 let charizardObj = {
     nombre: "Charizard",
-    vida: 5000000
+    vida: 500000
 }
 let blastoiseObj = {
     nombre: "Blastoise",
-    vida: 5000000
+    vida: 500000
 }
 sapn1.textContent = blastoiseObj.vida
 sapm2.textContent = charizardObj.vida
@@ -27,7 +27,7 @@ sapm2.textContent = charizardObj.vida
 function contraataque() {
     blastoise.classList.add("Blastoise1")
     charizard.classList.add("daño")
-    charizardObj.vida -= 10
+    charizardObj.vida -= 10000
     sapm2.textContent = charizardObj.vida
     murder.textContent = "Blastoise contraatacó"
     if(charizardObj.vida <1){
