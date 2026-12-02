@@ -23,7 +23,13 @@ let blastoiseObj = {
 }
 sapn1.textContent = blastoiseObj.vida
 sapm2.textContent = charizardObj.vida
-
+function reiniciar() {
+    charizardObj.vida = 5000000;
+    blastoiseObj.vida = 5000000;
+    sapm2.textContent = charizardObj.vida;
+    sapn1.textContent = blastoiseObj.vida;
+    murder.textContent = "¡Juego reiniciado! Que comience la batalla";
+}
 function contraataque() {
     blastoise.classList.add("Blastoise1")
     charizard.classList.add("daño")
